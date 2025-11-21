@@ -170,6 +170,8 @@ hooks-require-ability-active: false
 
 # The type of animation to use for tree toppling
 # Types: FANCY, DISINTEGRATE, CRUMBLE, NONE
+# You can override the animation a player will receive using the
+# permission ultimatetimber.animation.<type>
 tree-animation-type: FANCY
 
 # If the tree-animation-type is FANCY or CRUMBLE, make the blocks stick to the ground
@@ -315,7 +317,7 @@ trees:
       - VINE
     sapling: DARK_OAK_SAPLING
     plantable-soil: [ ]
-    max-log-distance-from-trunk: 3
+    max-log-distance-from-trunk: 4
     max-leaf-distance-from-log: 5
     search-for-leaves-diagonally: false
     drop-original-log: true
@@ -495,6 +497,33 @@ trees:
     drop-original-leaf: true
     log-loot: [ ]
     leaf-loot: [ ]
+    entire-tree-loot: [ ]
+    required-tools: [ ]
+    required-axe: false
+  pale_oak:
+    logs:
+      - PALE_OAK_LOG
+      - STRIPPED_PALE_OAK_LOG
+      - PALE_OAK_WOOD
+      - STRIPPED_PALE_OAK_WOOD
+    leaves:
+      - PALE_OAK_LEAVES
+      - PALE_HANGING_MOSS
+    sapling: PALE_OAK_SAPLING
+    plantable-soil: [ ]
+    max-log-distance-from-trunk: 4
+    max-leaf-distance-from-log: 5
+    search-for-leaves-diagonally: false
+    drop-original-log: true
+    drop-original-leaf: false
+    log-loot: [ ]
+    leaf-loot:
+      0:
+        material: PALE_OAK_SAPLING
+        chance: 5
+      1:
+        material: APPLE
+        chance: 0.5
     entire-tree-loot: [ ]
     required-tools: [ ]
     required-axe: false
